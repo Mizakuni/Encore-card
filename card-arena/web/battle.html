@@ -1,0 +1,21 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#080711"><title>ENCORE — Battle Stage</title><link rel="stylesheet" href="/battle.css"></head><body>
+<div class="battle-noise"></div><div class="battle-glow glow-left"></div><div class="battle-glow glow-right"></div>
+<header class="battle-header"><a href="/" class="battle-brand"><span class="brand-mark">E</span> ENCORE</a><div class="match-label"><i></i> LIVE MATCH / FIVE ROUNDS</div><div class="battle-header-actions"><button class="sound-button" id="soundToggle" type="button" aria-pressed="true" title="Toggle battle sound">SOUND ON</button><button class="exit-button" id="exitBattle">EXIT MATCH ↗</button></div></header>
+<main class="battle-main">
+  <section class="scoreboard"><div class="score-player"><span class="player-symbol">✦</span><div><small>PLAYER</small><b id="playerName">PLAYER</b></div></div><div class="score-center"><div class="score-value"><strong id="playerScore">0</strong><span>:</span><strong id="cpuScore">0</strong></div><small id="roundLabel">ROUND 01 / 05</small></div><div class="score-player rival"><div><small>RIVAL / CPU</small><b>THE CHALLENGER</b></div><span class="player-symbol">◆</span></div></section>
+  <section class="round-progress" id="roundProgress"></section>
+  <section class="battle-stage" id="battleStage">
+    <div class="stage-topline"><span id="statName">VOCAL ROUND</span><span class="stage-location">THE GRAND STAGE · ENCORE ARENA</span><span id="stageState">WAITING FOR REVEAL</span></div>
+    <div class="versus-layout">
+      <div class="fighter-panel player-fighter"><div class="fighter-heading"><span class="fighter-tag">YOUR PERFORMER</span><span class="fighter-index">01 / 05</span></div><div class="battle-card-wrap" id="playerCardWrap"><div class="card-back"><div class="card-back-mark">E</div><span>ENCORE</span><small>PERFORMER CARD</small></div></div><h2 id="playerCardName">Awaiting performer</h2><div class="fighter-meta" id="playerCardMeta">YOUR LINEUP</div><div class="power-readout"><small>ROUND POWER</small><strong id="playerPower">—</strong><span id="playerBonus"></span></div></div>
+      <div class="versus-mark"><span>VS</span><i></i><small>THE<br>SHOWDOWN</small></div>
+      <div class="fighter-panel rival-fighter"><div class="fighter-heading"><span class="fighter-tag">RIVAL PERFORMER</span><span class="fighter-index">01 / 05</span></div><div class="battle-card-wrap" id="cpuCardWrap"><div class="card-back"><div class="card-back-mark">E</div><span>ENCORE</span><small>PERFORMER CARD</small></div></div><h2 id="cpuCardName">A challenger approaches</h2><div class="fighter-meta" id="cpuCardMeta">CPU LINEUP</div><div class="power-readout"><small>ROUND POWER</small><strong id="cpuPower">—</strong><span id="cpuBonus"></span></div></div>
+    </div>
+    <div class="battle-result" id="battleResult"><span class="result-icon">✧</span><div><b>THE SPOTLIGHT IS READY</b><small>Tap reveal to turn the first card.</small></div></div>
+    <div class="battle-controls"><button class="battle-button" id="revealButton">REVEAL CARDS <span>↗</span></button><button class="battle-button next hidden" id="nextButton">NEXT ROUND <span>↗</span></button><button class="battle-button next hidden" id="finishButton">RETURN TO LOBBY <span>↗</span></button></div>
+    <div class="winner-track" id="winnerTrack"><span class="track-eq">♫</span><div><small>WINNER'S COVER TRACK</small><b id="winnerTrackName">Waiting for the winning card</b></div><span class="track-note">♪</span></div>
+  </section>
+  <section class="battle-logs"><div class="log-title"><span>ROUND HISTORY</span><span>BEST OF FIVE</span></div><div id="roundHistory" class="history-list"><span class="history-empty">No rounds played yet.</span></div></section>
+</main>
+<audio id="winnerAudio" preload="none"></audio><div id="battleToast" class="battle-toast"></div>
+<script src="/sound.js" defer></script><script src="/battle.js" defer></script></body></html>

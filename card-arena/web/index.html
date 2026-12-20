@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090812"><title>ENCORE — Music Card Arena</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div><div class="grain"></div>
+
+  <main id="authScreen" class="auth-screen">
+    <div class="auth-visual">
+      <div class="auth-brand"><span class="brand-mark">E</span><span>ENCORE<span class="brand-dot">.</span></span></div>
+      <div class="auth-copy"><p class="eyebrow">THE STAGE IS YOURS</p><h1>Every card<br><em>has a voice.</em></h1><p>Collect the artists. Build your lineup. Own the spotlight.</p></div>
+      <div class="auth-orbit orbit-a"></div><div class="auth-orbit orbit-b"></div>
+      <div class="auth-stamp">BETA<br><b>0.0.3</b></div>
+    </div>
+    <section class="auth-panel">
+      <div class="auth-tabs"><button class="auth-tab active" data-auth="login">SIGN IN</button><button class="auth-tab" data-auth="register">CREATE ACCOUNT</button></div>
+      <p class="eyebrow" id="authEyebrow">WELCOME BACK</p><h2 id="authTitle">Return to the stage.</h2><p class="muted" id="authDescription">Sign in to continue your collection.</p>
+      <form id="authForm" class="auth-form">
+        <label>USERNAME<input id="authUser" name="username" autocomplete="username" minlength="3" maxlength="18" required placeholder="Your performer name"></label>
+        <label>PASSWORD<input id="authPass" name="password" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters"></label>
+        <button class="button primary full" id="authSubmit" type="submit">ENTER ENCORE <span>↗</span></button>
+        <p class="form-error" id="authError" role="alert"></p>
+      </form>
+      <div class="auth-note"><span class="pulse-dot"></span> New players receive 5 starter cards.</div>
+    </section>
+  </main>
+
+  <div id="app" class="app-shell hidden">
+    <aside class="sidebar">
+      <a class="brand" href="#lobby"><span class="brand-mark">E</span><span>ENCORE<span class="brand-dot">.</span></span></a>
+      <div class="side-label">MAIN STAGE</div>
+      <nav class="side-nav">
+        <button class="nav-item active" data-page="lobby"><span class="nav-icon">◈</span><span>Lobby</span><b>01</b></button>
+        <button class="nav-item" data-page="deck"><span class="nav-icon">▤</span><span>Deck Edit</span><b>02</b></button>
+        <button class="nav-item" data-page="storage"><span class="nav-icon">▣</span><span>Deck Storage</span><b>03</b></button>
+        <button class="nav-item" data-page="gacha"><span class="nav-icon">✧</span><span>Gacha Deck</span><b>04</b></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-wallet"><span>ENCORE COINS</span><strong id="sideCoins">500</strong><small>ENCORE POINTS <b id="encorePoints">0</b></small><small>✦ <span id="ownedCount">5</span> cards collected</small></div>
+        <div class="profile-mini"><div class="avatar" id="avatar">M</div><div class="profile-data"><b id="sideName">Player</b><small id="sideRole">PLAYER</small></div><button id="settingsButton" class="icon-button" aria-label="Settings" title="Settings">⚙</button></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div><p class="eyebrow" id="pageEyebrow">THE MUSIC LOBBY</p><h1 id="pageTitle">Welcome to ENCORE</h1></div>
+        <div class="top-actions">
+          <div class="lobby-player" id="lobbyPlayer"><span class="equalizer"><i></i><i></i><i></i><i></i></span><div class="track-copy"><small>NOW PLAYING</small><b id="nowPlaying">No tracks loaded</b></div><button id="musicToggle" class="music-control" title="Play / pause">Ⅱ</button><button id="musicNext" class="music-control next" title="Next track">↗</button></div>
+          <button id="adminButton" class="button admin-button hidden" type="button">ADMIN TOOLS ↗</button>
+        </div>
+      </header>
+
+      <section class="page active" id="page-lobby">
+        <div class="hero-panel">
+          <div class="hero-lines"></div><div class="hero-content">
+            <p class="eyebrow"><span class="live-pill"><i></i> LIVE EXPERIENCE</span> MUSIC CARD BATTLE</p>
+            <h2>Your sound.<br><em>Your spotlight.</em></h2>
+            <p class="hero-sub">Five cards enter the stage. Five rounds decide the story. Build the perfect lineup and take the encore.</p>
+            <div class="hero-actions"><button id="startMatch" class="button primary hero-cta">START MATCH <span>↗</span></button><button class="button secondary" data-goto="deck">EDIT YOUR DECK</button></div>
+            <div class="hero-foot"><span>01 — 05</span><span class="hero-foot-line"></span><span>THE STAGE IS WAITING</span></div>
+          </div>
+          <div class="hero-art"><div class="disc disc-one"></div><div class="disc disc-two"></div><div class="hero-star">✦</div><div class="hero-caption">THE<br>ENCORE<br>ERA</div><div class="hero-number">01</div></div>
+        </div>
+        <div class="section-heading"><div><p class="eyebrow">YOUR CURRENT LINEUP</p><h2>Ready for the spotlight?</h2></div><button class="text-button" data-goto="deck">MANAGE DECK ↗</button></div>
+        <div class="lineup-row" id="lobbyLineup"></div>
+        <div class="lobby-bottom-grid">
+          <div class="info-card"><div class="info-icon">♫</div><div><p class="eyebrow">THE SOUNDTRACK</p><h3>Every winner gets their moment.</h3><p>Place your cover tracks in the matching music folder. A winning card will play its own song after the reveal.</p></div></div>
+          <div class="info-card small-info"><div class="info-icon">✧</div><div><p class="eyebrow">YOUR COLLECTION</p><h3><span id="lobbyCollectionCount">5</span> cards owned</h3><button class="text-button" data-goto="storage">OPEN STORAGE ↗</button></div></div>
+        </div>
+      </section>
+
+      <section class="page" id="page-deck">
+        <div class="page-intro"><div><p class="eyebrow">STRATEGY ROOM</p><h2>Build your lineup.</h2><p class="muted">Choose exactly five unique cards. Each round tests a different stat.</p></div><div class="deck-counter"><strong id="deckCount">5 / 5</strong><span>ACTIVE DECK</span></div></div>
+        <div class="selected-deck" id="selectedDeck"></div>
+        <div class="section-heading collection-head"><div><p class="eyebrow">YOUR OWNED CARDS</p><h3>Choose your performers</h3></div><div class="filter-row"><select id="deckCategory"><option value="all">All categories</option><option value="Jpop">J-pop</option><option value="Kpop">K-pop</option></select><select id="deckTier"><option value="all">All tiers</option><option>SR</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option></select><input id="deckSearch" class="search-input" placeholder="Search performer..."></div></div>
+        <div class="card-grid" id="deckCollection"></div>
+        <div class="sticky-save"><span id="deckSaveHint">Deck must contain exactly 5 cards.</span><button id="saveDeck" class="button primary">SAVE LINEUP ↗</button></div>
+      </section>
+
+      <section class="page" id="page-storage">
+        <div class="page-intro"><div><p class="eyebrow">YOUR ARCHIVE</p><h2>Deck storage.</h2><p class="muted">Every performer you've collected, across all six tiers.</p></div><div class="deck-counter"><strong id="storageTotal">5</strong><span>TOTAL CARDS</span></div></div>
+        <div class="storage-toolbar"><input id="storageSearch" class="search-input" placeholder="Search cards or groups..."><select id="storageCategory"><option value="all">All categories</option><option value="Jpop">J-pop</option><option value="Kpop">K-pop</option></select><select id="storageTier"><option value="all">All tiers</option><option>SR</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option></select></div>
+        <div class="card-grid" id="storageCollection"></div>
+      </section>
+
+      <section class="page" id="page-gacha">
+        <div class="gacha-hero"><div><p class="eyebrow">DISCOVERY / RANDOM DRAW</p><h2>Find your next<br><em>headline act.</em></h2><p>Pull new cards from the full J-pop and K-pop roster. Higher tiers are rarer.</p><div class="gacha-wallet">✦ <b id="gachaCoins">500</b> ENCORE COINS</div></div><div class="gacha-crystal">✧<span>ENCORE<br>GACHA</span></div></div>
+        
+        <div class="gacha-actions"><button id="drawOne" class="button secondary">SINGLE DRAW <b>100 ✦</b></button><button id="drawFive" class="button primary">FIVE DRAWS <b>450 ✦</b></button></div>
+        <div id="gachaStage" class="gacha-stage hidden" aria-live="polite"><button id="skipGacha" class="button secondary" type="button">SKIP ANIMATION ↗</button>
+          <div class="gacha-stage-heading"><span class="gacha-stage-kicker">SUMMONING / ENCORE RESONANCE</span><b id="gachaSummonTitle">A new performer is answering the call</b></div>
+          <div id="summonOrbit" class="summon-orbit"></div>
+          <p id="gachaSummonStatus" class="gacha-summon-status">Tuning the spotlight…</p>
+        </div>
+        <div id="gachaResult" class="gacha-result hidden"></div>
+      </section>
+
+      <footer class="app-footer"><span>ENCORE / MUSIC CARD ARENA</span><span>BETA 0.0.4 · MADE FOR THE STAGE</span></footer>
+    </main>
+  </div>
+
+  <div id="settingsModal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-backdrop" data-close-settings></div><div class="modal-panel settings-panel"><button class="modal-close" data-close-settings>×</button><p class="eyebrow">PLAYER SETTINGS</p><h2>Account & Profile</h2><div id="settingsProfile" class="settings-profile"></div><div class="settings-actions"><button id="showProfile" class="button secondary">SHOW PROFILE</button><button id="editAvatar" class="button secondary">EDIT PROFILE PICTURE</button><button id="editBio" class="button secondary">EDIT BIO</button><button id="logout" class="button danger">LOG OUT ↗</button></div><div id="profileEditor" class="hidden"><label>Bio<textarea id="bioInput" maxlength="180" placeholder="Tell other players about yourself..."></textarea></label><label>Profile picture<input id="avatarInput" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="saveProfile" class="button primary full">SAVE PROFILE</button></div></div></div>
+  <div id="matchModal" class="modal hidden" role="dialog" aria-modal="true"><div class="modal-backdrop" data-close-match></div><div class="modal-panel settings-panel"><button class="modal-close" data-close-match>×</button><p class="eyebrow">MATCHMAKING</p><h2>Choose your stage.</h2><div class="settings-actions"><button id="playCPU" class="button primary">PLAY WITH COMPUTER</button><button id="createRoom" class="button secondary">CREATE ROOM</button><div class="room-join"><input id="roomCodeInput" maxlength="6" placeholder="ROOM CODE"><button id="joinRoom" class="button secondary">JOIN</button></div><button id="searchMatch" class="button secondary">SEARCH MATCH</button><button id="cancelSearch" class="button danger hidden">CANCEL SEARCH</button></div><div id="matchStatus" class="muted"></div><div id="roomPanel" class="hidden"><b id="roomCodeLabel"></b><p id="roomPlayers"></p><label>Your stake card<select id="stakeCard"></select></label><button id="saveStake" class="button secondary">CONFIRM STAKE</button><button id="readyRoom" class="button primary">READY</button><div id="roomChatLog"></div><div class="room-join"><input id="roomChatInput" maxlength="240" placeholder="Message"><button id="sendRoomChat" class="button secondary">SEND</button></div></div></div></div>
+  <div id="cardModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Card preview"><div class="modal-backdrop" data-close="modal"></div><div class="modal-panel"><button class="modal-close" data-close="modal">×</button><div id="modalContent"></div></div></div>
+  <div id="toast" class="toast" role="status"></div>
+  <audio id="lobbyAudio" preload="none"></audio>
+  <script src="/select.js" defer></script>
+  <script src="/sound.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,4838 @@
+[
+  {
+    "id": "jpop-lilas-ikuta-sr",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "001",
+    "stats": {
+      "vocal": 94,
+      "dance": 90,
+      "stage": 96,
+      "style": 91,
+      "charisma": 94
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 9,
+      "description": "Pada ronde kelima, bonus aktif. +9 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-lilas-ikuta-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-lilas-ikuta-s",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "002",
+    "stats": {
+      "vocal": 88,
+      "dance": 91,
+      "stage": 91,
+      "style": 87,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 8,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +8 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-lilas-ikuta-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-lilas-ikuta-a",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "003",
+    "stats": {
+      "vocal": 81,
+      "dance": 81,
+      "stage": 84,
+      "style": 80,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 7,
+      "description": "Pada ronde kelima, bonus aktif. +7 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-lilas-ikuta-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-lilas-ikuta-b",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "004",
+    "stats": {
+      "vocal": 76,
+      "dance": 71,
+      "stage": 77,
+      "style": 76,
+      "charisma": 75
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 6,
+      "description": "Pada ronde pertama, bonus aktif. +6 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-lilas-ikuta-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-lilas-ikuta-c",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "005",
+    "stats": {
+      "vocal": 59,
+      "dance": 64,
+      "stage": 62,
+      "style": 57,
+      "charisma": 76
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 5,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +5 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-lilas-ikuta-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-lilas-ikuta-d",
+    "name": "Lilas Ikuta",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "006",
+    "stats": {
+      "vocal": 51,
+      "dance": 52,
+      "stage": 64,
+      "style": 62,
+      "charisma": 58
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 4,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +4 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-lilas-ikuta-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-sr",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "007",
+    "stats": {
+      "vocal": 94,
+      "dance": 95,
+      "stage": 98,
+      "style": 95,
+      "charisma": 97
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 9,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +9 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-tomoo-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-s",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "008",
+    "stats": {
+      "vocal": 95,
+      "dance": 94,
+      "stage": 93,
+      "style": 88,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Charisma, bonus stat aktif. +8 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-tomoo-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-a",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "009",
+    "stats": {
+      "vocal": 91,
+      "dance": 83,
+      "stage": 83,
+      "style": 79,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-tomoo-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-b",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "010",
+    "stats": {
+      "vocal": 69,
+      "dance": 78,
+      "stage": 77,
+      "style": 82,
+      "charisma": 82
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 6,
+      "description": "Pada ronde kelima, bonus aktif. +6 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-tomoo-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-c",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "011",
+    "stats": {
+      "vocal": 74,
+      "dance": 67,
+      "stage": 61,
+      "style": 59,
+      "charisma": 69
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Dance, bonus stat aktif. +5 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-tomoo-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-tomoo-d",
+    "name": "TOMOO",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "012",
+    "stats": {
+      "vocal": 50,
+      "dance": 60,
+      "stage": 59,
+      "style": 47,
+      "charisma": 58
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-tomoo-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-sr",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "013",
+    "stats": {
+      "vocal": 97,
+      "dance": 91,
+      "stage": 97,
+      "style": 91,
+      "charisma": 94
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 9,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +9 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-ado-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-s",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "014",
+    "stats": {
+      "vocal": 87,
+      "dance": 87,
+      "stage": 94,
+      "style": 90,
+      "charisma": 93
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Style, bonus stat aktif. +8 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-ado-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-a",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "015",
+    "stats": {
+      "vocal": 85,
+      "dance": 76,
+      "stage": 86,
+      "style": 78,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 7,
+      "description": "Pada ronde kelima, bonus aktif. +7 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-ado-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-b",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "016",
+    "stats": {
+      "vocal": 84,
+      "dance": 68,
+      "stage": 77,
+      "style": 80,
+      "charisma": 75
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Dance, bonus stat aktif. +6 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-ado-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-c",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "017",
+    "stats": {
+      "vocal": 62,
+      "dance": 68,
+      "stage": 70,
+      "style": 70,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 5,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +5 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-ado-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-ado-d",
+    "name": "Ado",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "018",
+    "stats": {
+      "vocal": 65,
+      "dance": 58,
+      "stage": 56,
+      "style": 46,
+      "charisma": 60
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Style, bonus stat aktif. +4 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-ado-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-sr",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "019",
+    "stats": {
+      "vocal": 93,
+      "dance": 98,
+      "stage": 100,
+      "style": 96,
+      "charisma": 93
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 9,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +9 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-mosawo-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-s",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "020",
+    "stats": {
+      "vocal": 93,
+      "dance": 92,
+      "stage": 94,
+      "style": 91,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-mosawo-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-a",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "021",
+    "stats": {
+      "vocal": 79,
+      "dance": 76,
+      "stage": 84,
+      "style": 83,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 7,
+      "description": "Pada ronde kelima, bonus aktif. +7 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-mosawo-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-b",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "022",
+    "stats": {
+      "vocal": 80,
+      "dance": 79,
+      "stage": 83,
+      "style": 69,
+      "charisma": 77
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 6,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +6 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-mosawo-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-c",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "023",
+    "stats": {
+      "vocal": 70,
+      "dance": 65,
+      "stage": 64,
+      "style": 68,
+      "charisma": 58
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 5,
+      "description": "Jika skor tertinggal, bonus aktif. +5 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-mosawo-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mosawo-d",
+    "name": "Mosawo",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "024",
+    "stats": {
+      "vocal": 52,
+      "dance": 49,
+      "stage": 64,
+      "style": 60,
+      "charisma": 57
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 4,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +4 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-mosawo-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-sr",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "025",
+    "stats": {
+      "vocal": 100,
+      "dance": 100,
+      "stage": 95,
+      "style": 91,
+      "charisma": 98
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Charisma, bonus stat aktif. +9 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-minami-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-s",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "026",
+    "stats": {
+      "vocal": 91,
+      "dance": 92,
+      "stage": 87,
+      "style": 85,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika skor tertinggal, bonus aktif. +8 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-minami-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-a",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "027",
+    "stats": {
+      "vocal": 80,
+      "dance": 88,
+      "stage": 81,
+      "style": 87,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 7,
+      "description": "Pada ronde pertama, bonus aktif. +7 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-minami-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-b",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "028",
+    "stats": {
+      "vocal": 74,
+      "dance": 75,
+      "stage": 83,
+      "style": 68,
+      "charisma": 76
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-minami-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-c",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "029",
+    "stats": {
+      "vocal": 73,
+      "dance": 69,
+      "stage": 75,
+      "style": 55,
+      "charisma": 64
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 5,
+      "description": "Pada ronde pertama, bonus aktif. +5 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-minami-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-minami-d",
+    "name": "Minami",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "030",
+    "stats": {
+      "vocal": 58,
+      "dance": 50,
+      "stage": 59,
+      "style": 45,
+      "charisma": 55
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 4,
+      "description": "Pada ronde pertama, bonus aktif. +4 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-minami-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-sr",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "SR",
+    "serial": "031",
+    "stats": {
+      "vocal": 94,
+      "dance": 92,
+      "stage": 92,
+      "style": 97,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 9,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +9 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-suzuka-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-s",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "S",
+    "serial": "032",
+    "stats": {
+      "vocal": 88,
+      "dance": 89,
+      "stage": 96,
+      "style": 94,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 8,
+      "description": "Pada ronde pertama, bonus aktif. +8 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-suzuka-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-a",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "A",
+    "serial": "033",
+    "stats": {
+      "vocal": 84,
+      "dance": 79,
+      "stage": 84,
+      "style": 79,
+      "charisma": 86
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +7 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-suzuka-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-b",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "B",
+    "serial": "034",
+    "stats": {
+      "vocal": 68,
+      "dance": 79,
+      "stage": 82,
+      "style": 82,
+      "charisma": 79
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-suzuka-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-c",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "C",
+    "serial": "035",
+    "stats": {
+      "vocal": 58,
+      "dance": 61,
+      "stage": 67,
+      "style": 66,
+      "charisma": 60
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 5,
+      "description": "Pada ronde kelima, bonus aktif. +5 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-suzuka-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-suzuka-d",
+    "name": "Suzuka",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "D",
+    "serial": "036",
+    "stats": {
+      "vocal": 54,
+      "dance": 43,
+      "stage": 52,
+      "style": 57,
+      "charisma": 56
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 4,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +4 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-suzuka-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-sr",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "SR",
+    "serial": "037",
+    "stats": {
+      "vocal": 97,
+      "dance": 97,
+      "stage": 92,
+      "style": 100,
+      "charisma": 97
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 9,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +9 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-mizyu-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-s",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "S",
+    "serial": "038",
+    "stats": {
+      "vocal": 83,
+      "dance": 85,
+      "stage": 93,
+      "style": 94,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-mizyu-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-a",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "A",
+    "serial": "039",
+    "stats": {
+      "vocal": 81,
+      "dance": 89,
+      "stage": 82,
+      "style": 88,
+      "charisma": 84
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Stage, bonus stat aktif. +7 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-mizyu-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-b",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "B",
+    "serial": "040",
+    "stats": {
+      "vocal": 70,
+      "dance": 79,
+      "stage": 77,
+      "style": 76,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-mizyu-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-c",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "C",
+    "serial": "041",
+    "stats": {
+      "vocal": 61,
+      "dance": 57,
+      "stage": 62,
+      "style": 72,
+      "charisma": 61
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Dance, bonus stat aktif. +5 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-mizyu-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-mizyu-d",
+    "name": "Mizyu",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "D",
+    "serial": "042",
+    "stats": {
+      "vocal": 58,
+      "dance": 45,
+      "stage": 58,
+      "style": 64,
+      "charisma": 56
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 4,
+      "description": "Jika skor tertinggal, bonus aktif. +4 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-mizyu-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-sr",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "SR",
+    "serial": "043",
+    "stats": {
+      "vocal": 93,
+      "dance": 100,
+      "stage": 95,
+      "style": 93,
+      "charisma": 98
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Vocal, bonus stat aktif. +9 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-rin-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-s",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "S",
+    "serial": "044",
+    "stats": {
+      "vocal": 88,
+      "dance": 91,
+      "stage": 91,
+      "style": 89,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +8 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-rin-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-a",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "A",
+    "serial": "045",
+    "stats": {
+      "vocal": 89,
+      "dance": 93,
+      "stage": 92,
+      "style": 89,
+      "charisma": 85
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-rin-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-b",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "B",
+    "serial": "046",
+    "stats": {
+      "vocal": 71,
+      "dance": 72,
+      "stage": 75,
+      "style": 77,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-rin-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-c",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "C",
+    "serial": "047",
+    "stats": {
+      "vocal": 71,
+      "dance": 71,
+      "stage": 63,
+      "style": 63,
+      "charisma": 62
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Dance, bonus stat aktif. +5 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-rin-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-rin-d",
+    "name": "Rin",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "D",
+    "serial": "048",
+    "stats": {
+      "vocal": 46,
+      "dance": 51,
+      "stage": 56,
+      "style": 47,
+      "charisma": 58
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Vocal, bonus stat aktif. +4 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-rin-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-sr",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "SR",
+    "serial": "049",
+    "stats": {
+      "vocal": 93,
+      "dance": 95,
+      "stage": 95,
+      "style": 93,
+      "charisma": 95
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 9,
+      "description": "Pada ronde pertama, bonus aktif. +9 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-kanon-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-s",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "S",
+    "serial": "050",
+    "stats": {
+      "vocal": 94,
+      "dance": 91,
+      "stage": 93,
+      "style": 90,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-kanon-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-a",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "A",
+    "serial": "051",
+    "stats": {
+      "vocal": 86,
+      "dance": 79,
+      "stage": 88,
+      "style": 83,
+      "charisma": 82
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 7,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +7 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-kanon-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-b",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "B",
+    "serial": "052",
+    "stats": {
+      "vocal": 67,
+      "dance": 75,
+      "stage": 73,
+      "style": 73,
+      "charisma": 74
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 6,
+      "description": "Jika skor tertinggal, bonus aktif. +6 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-kanon-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-c",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "C",
+    "serial": "053",
+    "stats": {
+      "vocal": 57,
+      "dance": 56,
+      "stage": 73,
+      "style": 65,
+      "charisma": 62
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Dance, bonus stat aktif. +5 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-kanon-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-kanon-d",
+    "name": "Kanon",
+    "category": "Jpop",
+    "group": "Atarashii Gakko!",
+    "tier": "D",
+    "serial": "054",
+    "stats": {
+      "vocal": 59,
+      "dance": 46,
+      "stage": 58,
+      "style": 45,
+      "charisma": 60
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 4,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +4 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-kanon-d.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-sr",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "SR",
+    "serial": "055",
+    "stats": {
+      "vocal": 92,
+      "dance": 90,
+      "stage": 89,
+      "style": 95,
+      "charisma": 99
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Stage, bonus stat aktif. +9 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/SR/jpop-yuika-sr.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-s",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "S",
+    "serial": "056",
+    "stats": {
+      "vocal": 88,
+      "dance": 90,
+      "stage": 84,
+      "style": 91,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Charisma, bonus stat aktif. +8 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/S/jpop-yuika-s.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-a",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "A",
+    "serial": "057",
+    "stats": {
+      "vocal": 86,
+      "dance": 83,
+      "stage": 87,
+      "style": 80,
+      "charisma": 93
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika skor tertinggal, bonus aktif. +7 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/A/jpop-yuika-a.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-b",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "B",
+    "serial": "058",
+    "stats": {
+      "vocal": 78,
+      "dance": 71,
+      "stage": 78,
+      "style": 81,
+      "charisma": 76
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 6,
+      "description": "Pada ronde kelima, bonus aktif. +6 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/B/jpop-yuika-b.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-c",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "C",
+    "serial": "059",
+    "stats": {
+      "vocal": 72,
+      "dance": 55,
+      "stage": 65,
+      "style": 61,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Vocal, bonus stat aktif. +5 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/C/jpop-yuika-c.svg",
+    "song": null
+  },
+  {
+    "id": "jpop-yuika-d",
+    "name": "Yuika",
+    "category": "Jpop",
+    "group": "Solo",
+    "tier": "D",
+    "serial": "060",
+    "stats": {
+      "vocal": 52,
+      "dance": 52,
+      "stage": 52,
+      "style": 58,
+      "charisma": 60
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Stage, bonus stat aktif. +4 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Jpop/D/jpop-yuika-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-sr",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "SR",
+    "serial": "061",
+    "stats": {
+      "vocal": 90,
+      "dance": 91,
+      "stage": 93,
+      "style": 92,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Vocal, bonus stat aktif. +9 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-wonhee-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-s",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "S",
+    "serial": "062",
+    "stats": {
+      "vocal": 90,
+      "dance": 95,
+      "stage": 88,
+      "style": 91,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-wonhee-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-a",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "A",
+    "serial": "063",
+    "stats": {
+      "vocal": 86,
+      "dance": 86,
+      "stage": 88,
+      "style": 75,
+      "charisma": 78
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-wonhee-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-b",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "B",
+    "serial": "064",
+    "stats": {
+      "vocal": 79,
+      "dance": 81,
+      "stage": 75,
+      "style": 71,
+      "charisma": 80
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 6,
+      "description": "Pada ronde pertama, bonus aktif. +6 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-wonhee-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-c",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "C",
+    "serial": "065",
+    "stats": {
+      "vocal": 68,
+      "dance": 71,
+      "stage": 63,
+      "style": 55,
+      "charisma": 67
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-wonhee-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-wonhee-d",
+    "name": "Wonhee",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "D",
+    "serial": "066",
+    "stats": {
+      "vocal": 49,
+      "dance": 63,
+      "stage": 62,
+      "style": 45,
+      "charisma": 55
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Style, bonus stat aktif. +4 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-wonhee-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-sr",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "SR",
+    "serial": "067",
+    "stats": {
+      "vocal": 93,
+      "dance": 92,
+      "stage": 94,
+      "style": 91,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Charisma, bonus stat aktif. +9 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-minju-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-s",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "S",
+    "serial": "068",
+    "stats": {
+      "vocal": 91,
+      "dance": 88,
+      "stage": 91,
+      "style": 90,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Vocal, bonus stat aktif. +8 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-minju-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-a",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "A",
+    "serial": "069",
+    "stats": {
+      "vocal": 82,
+      "dance": 78,
+      "stage": 91,
+      "style": 78,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Vocal, bonus stat aktif. +7 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-minju-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-b",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "B",
+    "serial": "070",
+    "stats": {
+      "vocal": 78,
+      "dance": 78,
+      "stage": 76,
+      "style": 79,
+      "charisma": 78
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-minju-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-c",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "C",
+    "serial": "071",
+    "stats": {
+      "vocal": 62,
+      "dance": 62,
+      "stage": 63,
+      "style": 55,
+      "charisma": 59
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 5,
+      "description": "Pada ronde pertama, bonus aktif. +5 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-minju-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-minju-d",
+    "name": "Minju",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "D",
+    "serial": "072",
+    "stats": {
+      "vocal": 48,
+      "dance": 46,
+      "stage": 57,
+      "style": 46,
+      "charisma": 51
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-minju-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-sr",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "SR",
+    "serial": "073",
+    "stats": {
+      "vocal": 97,
+      "dance": 92,
+      "stage": 97,
+      "style": 91,
+      "charisma": 97
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 9,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +9 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-moka-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-s",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "S",
+    "serial": "074",
+    "stats": {
+      "vocal": 88,
+      "dance": 90,
+      "stage": 95,
+      "style": 83,
+      "charisma": 95
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Charisma, bonus stat aktif. +8 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-moka-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-a",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "A",
+    "serial": "075",
+    "stats": {
+      "vocal": 85,
+      "dance": 75,
+      "stage": 79,
+      "style": 85,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-moka-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-b",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "B",
+    "serial": "076",
+    "stats": {
+      "vocal": 71,
+      "dance": 71,
+      "stage": 81,
+      "style": 73,
+      "charisma": 84
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Style, bonus stat aktif. +6 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-moka-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-c",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "C",
+    "serial": "077",
+    "stats": {
+      "vocal": 74,
+      "dance": 64,
+      "stage": 61,
+      "style": 65,
+      "charisma": 65
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 5,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +5 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-moka-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-moka-d",
+    "name": "Moka",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "D",
+    "serial": "078",
+    "stats": {
+      "vocal": 49,
+      "dance": 53,
+      "stage": 52,
+      "style": 52,
+      "charisma": 57
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 4,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +4 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-moka-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-sr",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "SR",
+    "serial": "079",
+    "stats": {
+      "vocal": 96,
+      "dance": 100,
+      "stage": 91,
+      "style": 89,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Vocal, bonus stat aktif. +9 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-yunah-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-s",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "S",
+    "serial": "080",
+    "stats": {
+      "vocal": 93,
+      "dance": 92,
+      "stage": 92,
+      "style": 87,
+      "charisma": 86
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika skor tertinggal, bonus aktif. +8 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-yunah-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-a",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "A",
+    "serial": "081",
+    "stats": {
+      "vocal": 81,
+      "dance": 84,
+      "stage": 87,
+      "style": 86,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika skor tertinggal, bonus aktif. +7 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-yunah-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-b",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "B",
+    "serial": "082",
+    "stats": {
+      "vocal": 80,
+      "dance": 71,
+      "stage": 68,
+      "style": 74,
+      "charisma": 80
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Stage, bonus stat aktif. +6 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-yunah-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-c",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "C",
+    "serial": "083",
+    "stats": {
+      "vocal": 60,
+      "dance": 60,
+      "stage": 61,
+      "style": 57,
+      "charisma": 67
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 5,
+      "description": "Pada ronde pertama, bonus aktif. +5 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-yunah-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-yunah-d",
+    "name": "Yunah",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "D",
+    "serial": "084",
+    "stats": {
+      "vocal": 53,
+      "dance": 62,
+      "stage": 57,
+      "style": 50,
+      "charisma": 51
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Dance, bonus stat aktif. +4 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-yunah-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-sr",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "SR",
+    "serial": "085",
+    "stats": {
+      "vocal": 93,
+      "dance": 95,
+      "stage": 95,
+      "style": 90,
+      "charisma": 100
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Vocal, bonus stat aktif. +9 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-iroha-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-s",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "S",
+    "serial": "086",
+    "stats": {
+      "vocal": 89,
+      "dance": 96,
+      "stage": 87,
+      "style": 86,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 8,
+      "description": "Pada ronde pertama, bonus aktif. +8 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-iroha-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-a",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "A",
+    "serial": "087",
+    "stats": {
+      "vocal": 77,
+      "dance": 90,
+      "stage": 90,
+      "style": 81,
+      "charisma": 83
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 7,
+      "description": "Pada ronde pertama, bonus aktif. +7 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-iroha-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-b",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "B",
+    "serial": "088",
+    "stats": {
+      "vocal": 77,
+      "dance": 75,
+      "stage": 78,
+      "style": 70,
+      "charisma": 72
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 6,
+      "description": "Pada ronde pertama, bonus aktif. +6 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-iroha-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-c",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "C",
+    "serial": "089",
+    "stats": {
+      "vocal": 68,
+      "dance": 66,
+      "stage": 70,
+      "style": 67,
+      "charisma": 73
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Style, bonus stat aktif. +5 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-iroha-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-iroha-d",
+    "name": "Iroha",
+    "category": "Kpop",
+    "group": "ILLIT",
+    "tier": "D",
+    "serial": "090",
+    "stats": {
+      "vocal": 57,
+      "dance": 61,
+      "stage": 60,
+      "style": 52,
+      "charisma": 52
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 4,
+      "description": "Pada ronde pertama, bonus aktif. +4 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-iroha-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-sr",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "091",
+    "stats": {
+      "vocal": 91,
+      "dance": 96,
+      "stage": 97,
+      "style": 94,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Charisma, bonus stat aktif. +9 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-ruka-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-s",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "092",
+    "stats": {
+      "vocal": 87,
+      "dance": 92,
+      "stage": 91,
+      "style": 87,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-ruka-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-a",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "093",
+    "stats": {
+      "vocal": 83,
+      "dance": 89,
+      "stage": 77,
+      "style": 85,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Dance, bonus stat aktif. +7 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-ruka-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-b",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "094",
+    "stats": {
+      "vocal": 73,
+      "dance": 68,
+      "stage": 72,
+      "style": 69,
+      "charisma": 68
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Style, bonus stat aktif. +6 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-ruka-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-c",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "095",
+    "stats": {
+      "vocal": 72,
+      "dance": 71,
+      "stage": 65,
+      "style": 61,
+      "charisma": 64
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-ruka-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ruka-d",
+    "name": "Ruka",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "096",
+    "stats": {
+      "vocal": 54,
+      "dance": 43,
+      "stage": 57,
+      "style": 53,
+      "charisma": 55
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 4,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +4 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-ruka-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-sr",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "097",
+    "stats": {
+      "vocal": 93,
+      "dance": 95,
+      "stage": 97,
+      "style": 97,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 9,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +9 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-asa-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-s",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "098",
+    "stats": {
+      "vocal": 85,
+      "dance": 95,
+      "stage": 91,
+      "style": 95,
+      "charisma": 93
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Dance, bonus stat aktif. +8 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-asa-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-a",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "099",
+    "stats": {
+      "vocal": 87,
+      "dance": 84,
+      "stage": 77,
+      "style": 89,
+      "charisma": 79
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Vocal, bonus stat aktif. +7 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-asa-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-b",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "100",
+    "stats": {
+      "vocal": 66,
+      "dance": 84,
+      "stage": 74,
+      "style": 80,
+      "charisma": 77
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Vocal, bonus stat aktif. +6 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-asa-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-c",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "101",
+    "stats": {
+      "vocal": 67,
+      "dance": 66,
+      "stage": 71,
+      "style": 68,
+      "charisma": 68
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-asa-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-asa-d",
+    "name": "Asa",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "102",
+    "stats": {
+      "vocal": 52,
+      "dance": 64,
+      "stage": 59,
+      "style": 50,
+      "charisma": 42
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-asa-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-sr",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "103",
+    "stats": {
+      "vocal": 100,
+      "dance": 100,
+      "stage": 98,
+      "style": 100,
+      "charisma": 98
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Charisma, bonus stat aktif. +9 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-pharita-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-s",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "104",
+    "stats": {
+      "vocal": 92,
+      "dance": 89,
+      "stage": 96,
+      "style": 88,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Charisma, bonus stat aktif. +8 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-pharita-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-a",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "105",
+    "stats": {
+      "vocal": 92,
+      "dance": 91,
+      "stage": 87,
+      "style": 82,
+      "charisma": 88
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-pharita-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-b",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "106",
+    "stats": {
+      "vocal": 75,
+      "dance": 74,
+      "stage": 81,
+      "style": 73,
+      "charisma": 71
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 6,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +6 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-pharita-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-c",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "107",
+    "stats": {
+      "vocal": 67,
+      "dance": 62,
+      "stage": 76,
+      "style": 69,
+      "charisma": 73
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Stage, bonus stat aktif. +5 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-pharita-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-pharita-d",
+    "name": "Pharita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "108",
+    "stats": {
+      "vocal": 49,
+      "dance": 57,
+      "stage": 51,
+      "style": 45,
+      "charisma": 63
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-pharita-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-sr",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "109",
+    "stats": {
+      "vocal": 93,
+      "dance": 96,
+      "stage": 99,
+      "style": 98,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 9,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +9 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-ahyeon-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-s",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "110",
+    "stats": {
+      "vocal": 86,
+      "dance": 91,
+      "stage": 85,
+      "style": 93,
+      "charisma": 84
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika skor tertinggal, bonus aktif. +8 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-ahyeon-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-a",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "111",
+    "stats": {
+      "vocal": 80,
+      "dance": 78,
+      "stage": 84,
+      "style": 76,
+      "charisma": 77
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Style, bonus stat aktif. +7 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-ahyeon-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-b",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "112",
+    "stats": {
+      "vocal": 75,
+      "dance": 71,
+      "stage": 73,
+      "style": 76,
+      "charisma": 77
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 6,
+      "description": "Jika skor tertinggal, bonus aktif. +6 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-ahyeon-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-c",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "113",
+    "stats": {
+      "vocal": 66,
+      "dance": 62,
+      "stage": 60,
+      "style": 63,
+      "charisma": 69
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Vocal, bonus stat aktif. +5 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-ahyeon-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-ahyeon-d",
+    "name": "Ahyeon",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "114",
+    "stats": {
+      "vocal": 43,
+      "dance": 49,
+      "stage": 47,
+      "style": 51,
+      "charisma": 48
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Stage, bonus stat aktif. +4 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-ahyeon-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-sr",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "115",
+    "stats": {
+      "vocal": 96,
+      "dance": 92,
+      "stage": 94,
+      "style": 100,
+      "charisma": 99
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 9,
+      "description": "Pada ronde kelima, bonus aktif. +9 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-chiquita-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-s",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "116",
+    "stats": {
+      "vocal": 89,
+      "dance": 92,
+      "stage": 96,
+      "style": 94,
+      "charisma": 95
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 8,
+      "description": "Pada ronde kelima, bonus aktif. +8 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-chiquita-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-a",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "117",
+    "stats": {
+      "vocal": 89,
+      "dance": 77,
+      "stage": 85,
+      "style": 89,
+      "charisma": 84
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika skor tertinggal, bonus aktif. +7 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-chiquita-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-b",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "118",
+    "stats": {
+      "vocal": 69,
+      "dance": 71,
+      "stage": 83,
+      "style": 76,
+      "charisma": 79
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 6,
+      "description": "Jika skor tertinggal, bonus aktif. +6 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-chiquita-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-c",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "119",
+    "stats": {
+      "vocal": 60,
+      "dance": 69,
+      "stage": 70,
+      "style": 62,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-chiquita-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chiquita-d",
+    "name": "Chiquita",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "120",
+    "stats": {
+      "vocal": 54,
+      "dance": 42,
+      "stage": 55,
+      "style": 56,
+      "charisma": 62
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-chiquita-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-sr",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "121",
+    "stats": {
+      "vocal": 100,
+      "dance": 100,
+      "stage": 91,
+      "style": 97,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Style, bonus stat aktif. +9 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-rami-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-s",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "122",
+    "stats": {
+      "vocal": 97,
+      "dance": 92,
+      "stage": 89,
+      "style": 94,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Vocal, bonus stat aktif. +8 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-rami-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-a",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "123",
+    "stats": {
+      "vocal": 84,
+      "dance": 82,
+      "stage": 83,
+      "style": 93,
+      "charisma": 79
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Style, bonus stat aktif. +7 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-rami-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-b",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "124",
+    "stats": {
+      "vocal": 78,
+      "dance": 74,
+      "stage": 69,
+      "style": 79,
+      "charisma": 74
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Charisma, bonus stat aktif. +6 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-rami-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-c",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "125",
+    "stats": {
+      "vocal": 71,
+      "dance": 74,
+      "stage": 57,
+      "style": 74,
+      "charisma": 64
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Style, bonus stat aktif. +5 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-rami-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rami-d",
+    "name": "Rami",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "126",
+    "stats": {
+      "vocal": 48,
+      "dance": 47,
+      "stage": 49,
+      "style": 49,
+      "charisma": 60
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Dance, bonus stat aktif. +4 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-rami-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-sr",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "SR",
+    "serial": "127",
+    "stats": {
+      "vocal": 92,
+      "dance": 94,
+      "stage": 96,
+      "style": 94,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Charisma, bonus stat aktif. +9 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-rora-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-s",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "S",
+    "serial": "128",
+    "stats": {
+      "vocal": 88,
+      "dance": 85,
+      "stage": 87,
+      "style": 85,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Charisma, bonus stat aktif. +8 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-rora-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-a",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "A",
+    "serial": "129",
+    "stats": {
+      "vocal": 81,
+      "dance": 81,
+      "stage": 84,
+      "style": 87,
+      "charisma": 75
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +7 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-rora-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-b",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "B",
+    "serial": "130",
+    "stats": {
+      "vocal": 79,
+      "dance": 76,
+      "stage": 74,
+      "style": 79,
+      "charisma": 72
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 6,
+      "description": "Pada ronde pertama, bonus aktif. +6 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-rora-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-c",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "C",
+    "serial": "131",
+    "stats": {
+      "vocal": 61,
+      "dance": 65,
+      "stage": 60,
+      "style": 68,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 5,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +5 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-rora-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-rora-d",
+    "name": "Rora",
+    "category": "Kpop",
+    "group": "BABYMONSTER",
+    "tier": "D",
+    "serial": "132",
+    "stats": {
+      "vocal": 54,
+      "dance": 50,
+      "stage": 57,
+      "style": 47,
+      "charisma": 44
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-rora-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-sr",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "133",
+    "stats": {
+      "vocal": 95,
+      "dance": 94,
+      "stage": 93,
+      "style": 95,
+      "charisma": 96
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 9,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +9 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-sana-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-s",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "134",
+    "stats": {
+      "vocal": 88,
+      "dance": 97,
+      "stage": 83,
+      "style": 94,
+      "charisma": 96
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 8,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +8 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-sana-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-a",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "135",
+    "stats": {
+      "vocal": 79,
+      "dance": 80,
+      "stage": 87,
+      "style": 88,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Vocal, bonus stat aktif. +7 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-sana-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-b",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "136",
+    "stats": {
+      "vocal": 83,
+      "dance": 79,
+      "stage": 79,
+      "style": 79,
+      "charisma": 82
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 6,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +6 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-sana-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-c",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "137",
+    "stats": {
+      "vocal": 65,
+      "dance": 67,
+      "stage": 62,
+      "style": 64,
+      "charisma": 62
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Dance, bonus stat aktif. +5 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-sana-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-sana-d",
+    "name": "Sana",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "138",
+    "stats": {
+      "vocal": 63,
+      "dance": 48,
+      "stage": 51,
+      "style": 55,
+      "charisma": 56
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Dance, bonus stat aktif. +4 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-sana-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-sr",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "139",
+    "stats": {
+      "vocal": 100,
+      "dance": 95,
+      "stage": 98,
+      "style": 96,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 9,
+      "description": "Pada ronde kelima, bonus aktif. +9 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-momo-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-s",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "140",
+    "stats": {
+      "vocal": 93,
+      "dance": 83,
+      "stage": 91,
+      "style": 85,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Dance, bonus stat aktif. +8 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-momo-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-a",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "141",
+    "stats": {
+      "vocal": 89,
+      "dance": 87,
+      "stage": 90,
+      "style": 87,
+      "charisma": 85
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Style, bonus stat aktif. +7 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-momo-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-b",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "142",
+    "stats": {
+      "vocal": 81,
+      "dance": 80,
+      "stage": 82,
+      "style": 77,
+      "charisma": 72
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 6,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +6 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-momo-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-c",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "143",
+    "stats": {
+      "vocal": 75,
+      "dance": 71,
+      "stage": 63,
+      "style": 66,
+      "charisma": 56
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 5,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +5 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-momo-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-momo-d",
+    "name": "Momo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "144",
+    "stats": {
+      "vocal": 66,
+      "dance": 59,
+      "stage": 49,
+      "style": 62,
+      "charisma": 48
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Style, bonus stat aktif. +4 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-momo-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-sr",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "145",
+    "stats": {
+      "vocal": 100,
+      "dance": 93,
+      "stage": 98,
+      "style": 100,
+      "charisma": 97
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 9,
+      "description": "Pada ronde pertama, bonus aktif. +9 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-jihyo-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-s",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "146",
+    "stats": {
+      "vocal": 89,
+      "dance": 89,
+      "stage": 94,
+      "style": 91,
+      "charisma": 92
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika skor tertinggal, bonus aktif. +8 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-jihyo-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-a",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "147",
+    "stats": {
+      "vocal": 84,
+      "dance": 80,
+      "stage": 88,
+      "style": 82,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Charisma, bonus stat aktif. +7 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-jihyo-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-b",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "148",
+    "stats": {
+      "vocal": 78,
+      "dance": 70,
+      "stage": 80,
+      "style": 79,
+      "charisma": 74
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Stage, bonus stat aktif. +6 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-jihyo-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-c",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "149",
+    "stats": {
+      "vocal": 73,
+      "dance": 65,
+      "stage": 57,
+      "style": 71,
+      "charisma": 69
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-jihyo-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jihyo-d",
+    "name": "Jihyo",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "150",
+    "stats": {
+      "vocal": 47,
+      "dance": 47,
+      "stage": 62,
+      "style": 61,
+      "charisma": 65
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 4,
+      "description": "Pada ronde pertama, bonus aktif. +4 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-jihyo-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-sr",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "151",
+    "stats": {
+      "vocal": 96,
+      "dance": 96,
+      "stage": 99,
+      "style": 92,
+      "charisma": 98
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Dance, bonus stat aktif. +9 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-tzuyu-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-s",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "152",
+    "stats": {
+      "vocal": 83,
+      "dance": 87,
+      "stage": 90,
+      "style": 96,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 8,
+      "description": "Pada ronde pertama, bonus aktif. +8 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-tzuyu-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-a",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "153",
+    "stats": {
+      "vocal": 81,
+      "dance": 83,
+      "stage": 81,
+      "style": 86,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Stage, bonus stat aktif. +7 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-tzuyu-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-b",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "154",
+    "stats": {
+      "vocal": 70,
+      "dance": 82,
+      "stage": 79,
+      "style": 70,
+      "charisma": 80
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Dance, bonus stat aktif. +6 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-tzuyu-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-c",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "155",
+    "stats": {
+      "vocal": 61,
+      "dance": 71,
+      "stage": 67,
+      "style": 65,
+      "charisma": 62
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 5,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +5 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-tzuyu-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-tzuyu-d",
+    "name": "Tzuyu",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "156",
+    "stats": {
+      "vocal": 58,
+      "dance": 45,
+      "stage": 47,
+      "style": 49,
+      "charisma": 58
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Dance, bonus stat aktif. +4 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-tzuyu-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-sr",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "157",
+    "stats": {
+      "vocal": 95,
+      "dance": 97,
+      "stage": 100,
+      "style": 97,
+      "charisma": 99
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 9,
+      "description": "Pada ronde pertama, bonus aktif. +9 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-nayeon-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-s",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "158",
+    "stats": {
+      "vocal": 88,
+      "dance": 94,
+      "stage": 92,
+      "style": 91,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika skor tertinggal, bonus aktif. +8 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-nayeon-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-a",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "159",
+    "stats": {
+      "vocal": 85,
+      "dance": 79,
+      "stage": 82,
+      "style": 89,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Style, bonus stat aktif. +7 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-nayeon-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-b",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "160",
+    "stats": {
+      "vocal": 72,
+      "dance": 82,
+      "stage": 74,
+      "style": 82,
+      "charisma": 81
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Style, bonus stat aktif. +6 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-nayeon-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-c",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "161",
+    "stats": {
+      "vocal": 58,
+      "dance": 63,
+      "stage": 70,
+      "style": 63,
+      "charisma": 57
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-nayeon-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-nayeon-d",
+    "name": "Nayeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "162",
+    "stats": {
+      "vocal": 56,
+      "dance": 45,
+      "stage": 47,
+      "style": 66,
+      "charisma": 55
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 4,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +4 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-nayeon-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-sr",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "163",
+    "stats": {
+      "vocal": 92,
+      "dance": 98,
+      "stage": 91,
+      "style": 94,
+      "charisma": 95
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Vocal, bonus stat aktif. +9 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-jeongyeon-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-s",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "164",
+    "stats": {
+      "vocal": 88,
+      "dance": 92,
+      "stage": 89,
+      "style": 91,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Vocal, bonus stat aktif. +8 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-jeongyeon-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-a",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "165",
+    "stats": {
+      "vocal": 77,
+      "dance": 86,
+      "stage": 78,
+      "style": 75,
+      "charisma": 93
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Stage, bonus stat aktif. +7 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-jeongyeon-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-b",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "166",
+    "stats": {
+      "vocal": 81,
+      "dance": 83,
+      "stage": 67,
+      "style": 80,
+      "charisma": 79
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Charisma, bonus stat aktif. +6 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-jeongyeon-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-c",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "167",
+    "stats": {
+      "vocal": 64,
+      "dance": 60,
+      "stage": 71,
+      "style": 60,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 5,
+      "description": "Pada ronde pertama, bonus aktif. +5 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-jeongyeon-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-jeongyeon-d",
+    "name": "Jeongyeon",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "168",
+    "stats": {
+      "vocal": 45,
+      "dance": 57,
+      "stage": 51,
+      "style": 57,
+      "charisma": 63
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 4,
+      "description": "Jika skor tertinggal, bonus aktif. +4 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-jeongyeon-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-sr",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "169",
+    "stats": {
+      "vocal": 96,
+      "dance": 92,
+      "stage": 98,
+      "style": 99,
+      "charisma": 100
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 9,
+      "description": "Pada ronde pertama, bonus aktif. +9 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-mina-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-s",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "170",
+    "stats": {
+      "vocal": 94,
+      "dance": 94,
+      "stage": 94,
+      "style": 96,
+      "charisma": 95
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Dance, bonus stat aktif. +8 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-mina-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-a",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "171",
+    "stats": {
+      "vocal": 86,
+      "dance": 81,
+      "stage": 87,
+      "style": 90,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Encore Chain",
+      "stat": "dance",
+      "condition": "previous",
+      "bonus": 7,
+      "description": "Jika kartu sebelumnya menang, bonus aktif. +7 Dance.",
+      "trigger": "previous"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-mina-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-b",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "172",
+    "stats": {
+      "vocal": 70,
+      "dance": 69,
+      "stage": 74,
+      "style": 76,
+      "charisma": 72
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Dance, bonus stat aktif. +6 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-mina-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-c",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "173",
+    "stats": {
+      "vocal": 70,
+      "dance": 60,
+      "stage": 67,
+      "style": 62,
+      "charisma": 70
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 5,
+      "description": "Pada ronde pertama, bonus aktif. +5 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-mina-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-mina-d",
+    "name": "Mina",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "174",
+    "stats": {
+      "vocal": 56,
+      "dance": 54,
+      "stage": 51,
+      "style": 53,
+      "charisma": 55
+    },
+    "passive": {
+      "name": "Final Crescendo",
+      "stat": "stage",
+      "condition": "last",
+      "bonus": 4,
+      "description": "Pada ronde kelima, bonus aktif. +4 Stage.",
+      "trigger": "last"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-mina-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-sr",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "175",
+    "stats": {
+      "vocal": 90,
+      "dance": 97,
+      "stage": 96,
+      "style": 100,
+      "charisma": 96
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 9,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +9 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-chaeyoung-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-s",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "176",
+    "stats": {
+      "vocal": 86,
+      "dance": 86,
+      "stage": 94,
+      "style": 95,
+      "charisma": 90
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 8,
+      "description": "Saat ronde Stage, bonus stat aktif. +8 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-chaeyoung-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-a",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "177",
+    "stats": {
+      "vocal": 85,
+      "dance": 87,
+      "stage": 83,
+      "style": 88,
+      "charisma": 87
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 7,
+      "description": "Jika skor tertinggal, bonus aktif. +7 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-chaeyoung-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-b",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "178",
+    "stats": {
+      "vocal": 71,
+      "dance": 76,
+      "stage": 78,
+      "style": 85,
+      "charisma": 80
+    },
+    "passive": {
+      "name": "Style Signature",
+      "stat": "style",
+      "condition": "always",
+      "bonus": 6,
+      "description": "Saat ronde Style, bonus stat aktif. +6 Style.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-chaeyoung-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-c",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "179",
+    "stats": {
+      "vocal": 69,
+      "dance": 60,
+      "stage": 68,
+      "style": 67,
+      "charisma": 73
+    },
+    "passive": {
+      "name": "Fan Resonance",
+      "stat": "charisma",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Charisma, bonus stat aktif. +5 Charisma.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-chaeyoung-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-chaeyoung-d",
+    "name": "Chaeyoung",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "180",
+    "stats": {
+      "vocal": 42,
+      "dance": 62,
+      "stage": 45,
+      "style": 51,
+      "charisma": 61
+    },
+    "passive": {
+      "name": "Perfect Pitch",
+      "stat": "vocal",
+      "condition": "always",
+      "bonus": 4,
+      "description": "Saat ronde Vocal, bonus stat aktif. +4 Vocal.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-chaeyoung-d.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-sr",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "SR",
+    "serial": "181",
+    "stats": {
+      "vocal": 90,
+      "dance": 94,
+      "stage": 95,
+      "style": 92,
+      "charisma": 100
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 9,
+      "description": "Saat ronde Stage, bonus stat aktif. +9 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi SR adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/SR/kpop-dahyun-sr.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-s",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "S",
+    "serial": "182",
+    "stats": {
+      "vocal": 83,
+      "dance": 83,
+      "stage": 89,
+      "style": 89,
+      "charisma": 89
+    },
+    "passive": {
+      "name": "Comeback Chorus",
+      "stat": "vocal",
+      "condition": "behind",
+      "bonus": 8,
+      "description": "Jika tertinggal skor, bonus aktif pada stat terkait. +8 Vocal.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang menonjolkan energi panggung, presisi, dan chemistry dengan penonton. Versi S adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/S/kpop-dahyun-s.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-a",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "A",
+    "serial": "183",
+    "stats": {
+      "vocal": 77,
+      "dance": 75,
+      "stage": 83,
+      "style": 91,
+      "charisma": 91
+    },
+    "passive": {
+      "name": "Rhythm Driver",
+      "stat": "dance",
+      "condition": "always",
+      "bonus": 7,
+      "description": "Saat ronde Dance, bonus stat aktif. +7 Dance.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan identitas musikal yang berani dan aura pertunjukan yang kuat. Versi A adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/A/kpop-dahyun-a.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-b",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "B",
+    "serial": "184",
+    "stats": {
+      "vocal": 76,
+      "dance": 79,
+      "stage": 77,
+      "style": 81,
+      "charisma": 73
+    },
+    "passive": {
+      "name": "Opening Impact",
+      "stat": "style",
+      "condition": "first",
+      "bonus": 6,
+      "description": "Pada ronde pertama, bonus aktif. +6 Style.",
+      "trigger": "first"
+    },
+    "story": "Kartu fan-made dengan konsep performer yang membangun atmosfer lewat melodi dan ekspresi. Versi B adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/B/kpop-dahyun-b.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-c",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "C",
+    "serial": "185",
+    "stats": {
+      "vocal": 58,
+      "dance": 56,
+      "stage": 72,
+      "style": 60,
+      "charisma": 75
+    },
+    "passive": {
+      "name": "Spotlight Magnet",
+      "stat": "stage",
+      "condition": "always",
+      "bonus": 5,
+      "description": "Saat ronde Stage, bonus stat aktif. +5 Stage.",
+      "trigger": "always"
+    },
+    "story": "Kartu fan-made dengan fokus pada harmoni, karakter, dan daya tarik visual. Versi C adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/C/kpop-dahyun-c.svg",
+    "song": null
+  },
+  {
+    "id": "kpop-dahyun-d",
+    "name": "Dahyun",
+    "category": "Kpop",
+    "group": "TWICE",
+    "tier": "D",
+    "serial": "186",
+    "stats": {
+      "vocal": 56,
+      "dance": 54,
+      "stage": 59,
+      "style": 64,
+      "charisma": 54
+    },
+    "passive": {
+      "name": "Underdog Spark",
+      "stat": "charisma",
+      "condition": "behind",
+      "bonus": 4,
+      "description": "Jika skor tertinggal, bonus aktif. +4 Charisma.",
+      "trigger": "behind"
+    },
+    "story": "Kartu fan-made yang mengubah ritme sederhana menjadi momen panggung yang berkesan. Versi D adalah interpretasi visual dan statistik khusus untuk koleksi ENCORE.",
+    "image": "/assets/cards/Kpop/D/kpop-dahyun-d.svg",
+    "song": null
+  }
+]
